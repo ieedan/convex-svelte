@@ -71,7 +71,6 @@
 		"vitest": "^2.1.9"
 	},
 	"dependencies": {
-		"esm-env": "^1.2.2",
-		"runed": "^0.31.1"
+		"esm-env": "^1.2.2"
 	}
 }

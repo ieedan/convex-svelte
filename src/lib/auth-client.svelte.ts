@@ -12,7 +12,7 @@ export type ConvexAuthState = {
 	isAuthenticated: boolean;
 };
 
-type UseAuth = () => {
+export type UseAuth = () => {
 	isLoading: boolean;
 	isAuthenticated: boolean;
 	fetchAccessToken: (args: { forceRefreshToken: boolean }) => Promise<string | null>;

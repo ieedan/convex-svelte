@@ -1,0 +1,2 @@
+overrides:
+  convex-svelte: link:../../../Library/pnpm/global/5/node_modules/convex-svelte
